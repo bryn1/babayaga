@@ -10,7 +10,7 @@ docs/ARCHITECTURE.md §R2). Zero Blizzard assets, zero D2-derived product names:
 appears in this repo only as a cited reference key in provenance comments, docs and the LEDGER.
 No license applies to third-party content because none is present.
 
-## State — pre-v0.5.0: M4 tagged (v0.4.0); the v0.5.0 notes are committed, the tag awaits the owner green run
+## State — v0.6.0 "D2 Feel" tagged: painted aligned world, D2 camera + glide, click-kills, animations, mob hierarchy, bottom-band HUD, 26x26 fields
 
 The tagged release is v0.4.0 (Milestone 4). MILESTONE 5 ("make it visible") passed its
 twin-green windowed gate 2026-11-02 (`TEST-verdict-m5-b.md`, VERDICT PASS, JUDGED
